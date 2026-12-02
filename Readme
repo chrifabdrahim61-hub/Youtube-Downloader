@@ -1,15 +1,15 @@
-# 🎥 YouTube Video Downloader
+#🎥 YouTube Video Downloader
 
 A simple Python YouTube downloader using **yt-dlp**.
 
-## Features
+##Features
 
 - Download YouTube videos
 - Choose **360p, 720p, or 1080p**
 - Automatically saves videos in the project folder
 - Video and audio are merged using **FFmpeg**
 
-## Installation
+##Installation
 
 ```bash
 python -m pip install -r requirements.txt
